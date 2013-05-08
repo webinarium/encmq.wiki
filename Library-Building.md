@@ -32,11 +32,16 @@ EncMQ pretends to be a cross-platform library and, talking about its building, C
 
 ### Boost (optionally)
 
-The UnitTest application uses 'Thread' Boost library, so you have to install it if you are going to work with tests. If required Boost libraries are not found, it will not break the compilation - UnitTest application is automatically excluded from building with no harm to the library.
+The UnitTest application uses 'DateTime' and 'Thread' Boost libraries, so you have to install it if you are going to work with tests. If required Boost libraries are not found, it will not break the compilation - UnitTest application is automatically excluded from building with no harm to the library.
 
 Boost libraries must be as of version 1.29.0 at least. You can find installation details at [Boost home page](http://www.boost.org/). Windows users, who don't want to fall into building the Boost, can use official prebuilt Boost binaries from [BoostPro Computing](http://www.boostpro.com/download/). Just download installer, launch it, and choose at least following items to install (they will be automatically downloaded by installer):
 
 * Boost header files
+* Boost DateTime
+  * Multithreaded
+  * Multithreaded debug
+  * Multithreaded, static runtime
+  * Multithreaded debug, static runtime
 * Boost Thread
   * Multithreaded
   * Multithreaded debug
