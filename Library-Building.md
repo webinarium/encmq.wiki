@@ -30,7 +30,11 @@ The library uses [CMake](http://www.cmake.org/) to generate required build confi
 
 EncMQ pretends to be a cross-platform library and, talking about its building, CMake helps with this, so you probably can use any compiler on any system. The proven cases are GCC for Linux and Visual Studio 2008 or later for Windows - both are fine and can be used to build the project.
 
-### Boost (optionally)
+### ZeroMQ (optional)
+
+If you have ZeroMQ library installed in your system, EncMQ will not build ZeroMQ from its sources and will just link against your system files.
+
+### Boost (optional)
 
 The UnitTest application uses 'DateTime' and 'Thread' Boost libraries, so you have to install it if you are going to work with tests. If required Boost libraries are not found, it will not break the compilation - UnitTest application is automatically excluded from building with no harm to the library.
 
