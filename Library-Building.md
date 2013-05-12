@@ -1,14 +1,14 @@
 ## Project structure
 
-EncMQ depends on several 3rd party libraries, which are put into the repository and are built together with the library.
+EncMQ depends on several 3rd party libraries, which are put into the ```vendor``` directory and, if necessary, are built together with the library.
 
-* ```include``` - common project include directory
-* [```log4cplus```](http://log4cplus.sourceforge.net/) - run-time logging library
-* [```protobuf/protoc```](http://code.google.com/apis/protocolbuffers/) - compile-time serialization library
-* [```zeromq```](http://www.zeromq.org/) - networking library
+* ```cmake``` - common CMake files
 * ```encmq``` - the library itself
 * ```keygen``` - RSA keys generation utility
 * ```test``` - UnitTest application
+* [```vendor/log4cplus```](http://log4cplus.sourceforge.net/) - run-time logging library
+* [```vendor/protobuf```](http://code.google.com/apis/protocolbuffers/), [```vendor/protoc```](http://code.google.com/apis/protocolbuffers/) - compile-time serialization library
+* [```vendor/zeromq```](http://www.zeromq.org/) - networking library
 
 ## Prerequisites
 
