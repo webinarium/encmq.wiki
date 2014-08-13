@@ -58,15 +58,15 @@ Boost libraries must be as of version 1.29.0 at least. You can find installation
 
 If you are familiar with CMake, you know how to generate a project file for your favourite IDE, like KDevelop, Code::Blocks, Eclipse, whatever. Otherwise the simplest way is generate standard UNIX makefiles:
 
-```txt
-$ hg clone https://bitbucket.org/arodygin/encmq
+```sh
+$ git clone https://github.com/arodygin/encmq.git
 $ cd encmq
 $ ./unix.sh
 ```
 
 This will generate some default configuration. If you need another, you can use one of following options:
 
-```txt
+```sh
 $ ./unix.sh Debug
 $ ./unix.sh Release
 $ ./unix.sh RelWithDebInfo
@@ -75,7 +75,7 @@ $ ./unix.sh MinSizeRel
 
 When generation is successfully completed, just launch compilation as usual:
 
-```txt
+```sh
 $ make
 ```
 
@@ -87,8 +87,8 @@ In case of errors in CMake or building please raise [new issue](//github.com/aro
 
 First of all, generate Visual Studio 2008 solution:
 
-```txt
-> hg clone https://bitbucket.org/arodygin/encmq
+```sh
+> git clone https://github.com/arodygin/encmq.git
 > cd encmq
 > vs2008.cmd
 ```
