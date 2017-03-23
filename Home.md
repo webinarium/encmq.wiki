@@ -2,9 +2,9 @@ This library provides simple and easy-to-use API for messages interchange betwee
 
 ## Contents
 
-* [Library Building](//github.com/arodygin/encmq/wiki/Library-Building)
-* [Runtime Logging](//github.com/arodygin/encmq/wiki/Runtime-Logging)
-* [Connection](//github.com/arodygin/encmq/wiki/Connection)
-* [Serialization](//github.com/arodygin/encmq/wiki/Serialization)
-* [Request/Reply Schema](//github.com/arodygin/encmq/wiki/Request-Reply-Schema)
-* [Publish/Subscribe Schema](//github.com/arodygin/encmq/wiki/Publish-Subscribe-Schema)
+* [Library Building](//github.com/webinarium/encmq/wiki/Library-Building)
+* [Runtime Logging](//github.com/webinarium/encmq/wiki/Runtime-Logging)
+* [Connection](//github.com/webinarium/encmq/wiki/Connection)
+* [Serialization](//github.com/webinarium/encmq/wiki/Serialization)
+* [Request/Reply Schema](//github.com/webinarium/encmq/wiki/Request-Reply-Schema)
+* [Publish/Subscribe Schema](//github.com/webinarium/encmq/wiki/Publish-Subscribe-Schema)

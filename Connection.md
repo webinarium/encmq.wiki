@@ -1,7 +1,7 @@
 [ZeroMQ](http://www.zeromq.org/) provides several protocols and messages exchange schemes. This library reduces it to "tcp" protocol and two following schemes:
 
-* [request/reply](//github.com/arodygin/encmq/wiki/Request-Reply-Schema),
-* [publish/subscribe](//github.com/arodygin/encmq/wiki/Publish-Subscribe-Schema).
+* [request/reply](//github.com/webinarium/encmq/wiki/Request-Reply-Schema),
+* [publish/subscribe](//github.com/webinarium/encmq/wiki/Publish-Subscribe-Schema).
 
 Thus, the following classes are provided by the library:
 

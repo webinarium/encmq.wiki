@@ -52,14 +52,14 @@ Boost libraries must be as of version 1.29.0 at least. You can find installation
   * Multithreaded, static runtime
   * Multithreaded debug, static runtime
 
-![BoostPro](https://raw.github.com/wiki/arodygin/encmq/boostpro.png)
+![BoostPro](https://raw.github.com/wiki/webinarium/encmq/boostpro.png)
 
 ## Building for Linux
 
 If you are familiar with CMake, you know how to generate a project file for your favourite IDE, like KDevelop, Code::Blocks, Eclipse, whatever. Otherwise the simplest way is generate standard UNIX makefiles:
 
 ```sh
-$ git clone https://github.com/arodygin/encmq.git
+$ git clone https://github.com/webinarium/encmq.git
 $ cd encmq
 $ ./unix.sh
 ```
@@ -81,14 +81,14 @@ $ make
 
 This will build the entire project. You can also list all possible make's targets with ```make help```.
 
-In case of errors in CMake or building please raise [new issue](//github.com/arodygin/encmq/issues/new) with detailed description and output.
+In case of errors in CMake or building please raise [new issue](//github.com/webinarium/encmq/issues/new) with detailed description and output.
 
 ## Building for Windows
 
 First of all, generate Visual Studio 2008 solution:
 
 ```sh
-> git clone https://github.com/arodygin/encmq.git
+> git clone https://github.com/webinarium/encmq.git
 > cd encmq
 > vs2008.cmd
 ```
